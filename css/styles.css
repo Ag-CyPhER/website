@@ -551,8 +551,11 @@ progress {
 #equipment .card-text,
 #people .team-member p,
 #people .team-member .text-white-50,
+#people .team-member .team-affiliation,
 #people .list-unstyled li,
-#news .list-unstyled li,
+#media .card-text,
+#news .timeline-content em,
+#news .timeline-content span,
 #publications .list-unstyled li,
 #contact .small {
   font-size: 115%;
@@ -12963,7 +12966,7 @@ body {
 }
 
 #mainNav .navbar-toggler {
-  font-size: 80%;
+  font-size: 1rem;
   padding: 0.75rem;
   color: #64a19d;
   border: 1px solid #64a19d;
@@ -13054,7 +13057,7 @@ body {
   box-shadow: 0 0.1875rem 0.1875rem 0 rgba(0, 0, 0, 0.1) !important;
   padding: 1.25rem 2rem;
   font-family: "Varela Round", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
-  font-size: 80%;
+  font-size: 1rem;
   text-transform: uppercase;
   letter-spacing: 0.15rem;
   border: 0;
@@ -13148,11 +13151,11 @@ body {
 
 .projects-section .project-text {
   padding: 3rem;
-  font-size: 130%;
+  font-size: 115%;
 }
 
 .projects-section .research-desc {
-  font-size: 130%;
+  font-size: 115%;
 }
 
 @media (min-width: 992px) {
@@ -13209,12 +13212,17 @@ body {
 }
 
 .contact-section .card h4 {
-  font-size: 1.5rem;
-  /* 24px */
-  /* Increase heading size */
+  font-size: calc(1.275rem + 0.3vw);
+  /* Same scale as the other h4 titles: 24px from 1200px up */
   font-weight: 650;
   font-family: "JetBrains Mono", monospace !important;
   /* Force font family */
+}
+
+@media (min-width: 1200px) {
+  .contact-section .card h4 {
+    font-size: 1.5rem;
+  }
 }
 
 /* Remove underline from email */
@@ -13506,7 +13514,7 @@ body {
   text-decoration: none !important;
   color: #000 !important;
   display: block;
-  font-size: 1.1rem;
+  font-size: 1.15rem;
   margin-bottom: 0;
 }
 .publication-link strong {
@@ -13520,7 +13528,7 @@ body {
 }
 .publication-item em {
   color: #6c757d !important;
-  font-size: 0.95rem;
+  font-size: 1rem;
 }
 
 /* Preloader */
