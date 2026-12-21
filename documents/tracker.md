@@ -1,5 +1,13 @@
 # Website Update Tracker
 
+## 12/21/2026
+
+- [x] 1. Research: Add RIVULET project
+- [x] 2. Update personnel: Puran graduated; Both Jerome and Tamahjoy are GRAs; 
+- [x] 3. News: Annamalai HenHatch award; Tamahjoy CANR Research Symposium MS level - 3rd Place
+- [] 4. Minor fixes.
+
+
 ## 12/09/2025
 - [x] 1. Keep consistent font size through out the website.
 - [x] 2. Need to make the Home page better.
@@ -32,4 +40,4 @@
 - [x] **New Publications**: Added the PRIM3 (Lima Bean Pod Counting) and Harnessing Citizen Science papers to the top of the Key Publications list.
 - [x] **App Integrations**: Added Apple App Store and Google Play Store link buttons directly inside the Blueberry Yield Prediction project description.
 - [x] **Update Socials**: Confirm & update socials and headshots for the newly added grad students.
-- [ ] **Update Socials**: Update socials for missing grad students.
+- [x] **Update Socials**: Update socials for missing grad students.

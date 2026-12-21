@@ -13471,6 +13471,14 @@ body {
   }
 }
 
+/* Match the row spacing of Former Graduates, whose cards end in a
+   paragraph that gets 5rem from ".about-section p" */
+@media (min-width: 992px) {
+  .team-rows {
+    row-gap: 5rem;
+  }
+}
+
 /* Publications Interactive Cards */
 #publications .list-unstyled {
   display: flex;
