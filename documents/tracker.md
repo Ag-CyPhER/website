@@ -5,7 +5,7 @@
 - [x] 1. Research: Add RIVULET project
 - [x] 2. Update personnel: Puran graduated; Both Jerome and Tamahjoy are GRAs; 
 - [x] 3. News: Annamalai HenHatch award; Tamahjoy CANR Research Symposium MS level - 3rd Place
-- [] 4. Minor fixes.
+- [x] 4. Minor fixes.
 
 
 ## 12/09/2025
